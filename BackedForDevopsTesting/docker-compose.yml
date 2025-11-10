@@ -1,0 +1,6 @@
+services:
+  spring_boot_app:
+    build : .
+    container_name: spring_boot_app_for_devops_lab
+    ports :
+    - "8081:8081"
